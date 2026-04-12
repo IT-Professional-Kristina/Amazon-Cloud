@@ -1,0 +1,81 @@
+I. Who created AWS -
+  a. AWS was created by AMAZON at the time led by Jeff Bezos and early engineering leaders like Andy Jassy
+II. What is AWS
+  a. Amazong Web Services is a cloud computing platform that provides on-demand IT resources over the internet. 
+  A. Instead of buying physical servers, companies can rent: 
+    a. Computing power
+    b. storage
+    c. databases
+    d. networking
+    e. AI/ML tools
+      * all delivered via the cloud
+III. When did AWS start?
+  A. Early 2000s Amazon engineers built internal infrastructure to scale its retail platform
+  B. 2006 (official launch)
+    a. Amazon released its first cloud services
+      a. S3 (Simple Storage Service)
+      b. EC2 (Elastic Compute Cloud)
+IV. Where does AWS operate?
+   * It operates through: 
+      a. Regions(geographic areas like North America, Europe, Asia)
+      b. Availability Zones (isolated data centers within regions)
+    * This allows: 
+      a. High availability
+      b. Disaster recovery 
+      c. Low Latency worldwide
+ VI. Why was AWS created?
+    a. Internal inefficiency
+      a. Teams were repeatedly building the same infrastructure tools
+    b. Unused server capacity
+      a. Data Centers had idle compute power
+    c. Market opportunity
+      a. Businesses needed scalable IT withoug huge upfront costs. 
+  * Takeaway infrastructure into a utility service, like electricity
+A. How does AWS work?
+  1. AWS uses pay-as-you-go model: 
+    a. Users provision resources via a web console or API
+    b. AWS runs everyting in its global data centers
+    c. Billing is based on usage (compute hours, storage, bandwidth)
+  * Technically, it relies on: 
+  - Virtualization
+  -Distributed systems
+  - Massive global data center infrastructure
+  B. Is AWS really cloud?
+    * AWS is a leading example of: 
+      -IaaS (Infrastructure as a Service)
+      -PaaS (PaaS Platform as a Service)
+      -Some SaaS-like services
+VII. What products does AWS offer? (Cloud -Focused)
+  1. Compute (Virtual Servers)
+    a. EC2 (Elastic Compute Cloud) - scalable virtual machines
+    b. Lambda - serverless computing (run code without managing servers)
+  2. Storage
+    a. S3 (Simple Storage Service) - object storage (files, backups, media)
+    b. EBS (Elastic Block Store) - disk storage for EC2
+    c. Glacier - long-term archival storage
+  3. Databases
+    a. RDS (Relational Database Service) - managed SQL databases
+    b. DynamoDB - NoSQL database
+    c. Aurora - high performance relational database
+  4. Networking
+    a. VPC (Virtual Private Cloud) - isolated cloud network
+    b. Route 53- DNS and traffic routing
+    c. CloudFront - content delivery network (CDN)
+  5. Security & Identity
+    a. IAM (Identity and Access Management) - permissions and access control
+    b. Shield/WAF - protection against attacks
+  6. AI & Machine Learning
+    a. SageMaker - build/train ML models
+    b. Rekognition - image/video analysis
+    c. Comprehend - natual language processing
+  7. DevOps & Monitoring
+    a. CloudWatch - monitoring and logging
+    b. CloudFormation - infrastructure as code
+    c. CodePipeline/CodeBuild - CI/CD automation
+*AWS transformed IT by
+  - eliminatin upfront infrastrucre costs
+  - enabling startups to scale instantly
+  - powering major platforms (Netflix, Airbnb, etc)
+  - Leading the global cloud market alongside competitors
+
+
